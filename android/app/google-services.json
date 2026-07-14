@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "758915255434",
+    "project_id": "zihinnotu-a9742",
+    "storage_bucket": "zihinnotu-a9742.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758915255434:android:4a59f2ade8b0f3efc3f173",
+        "android_client_info": {
+          "package_name": "com.mycompany.CounterApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAna7fqAPzRSO-tvhq34m0k06mja5IF70M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
